@@ -38,6 +38,4 @@ Reflection
 
 Using inheritance made the code much cleaner and shorter. Instead of writing brand, year, displayInfo(), and the driver logic in every single vehicle class, I put all of that in Vehicle and let Car, Motorcycle, and Truck reuse it. Method overriding also made it easy to customize what each vehicle prints when starting or stopping its engine, all while storing them together in one Vehicle[] array and running them in a single loop.
 
-```bash
-javac *.java
-java Main
+
