@@ -18,21 +18,14 @@ In this program, there is a base `Vehicle` class and three specific types of veh
 - `private` is used for fields that belong only to one class (like `brand`, `doors`, `capacity`, `driver`, `name`) so they are kept encapsulated.
 - `protected` is used for `year` in `Vehicle` so subclasses can access it directly if needed.
 - Default (no modifier) is used for `showDriver()` in `Vehicle` so classes in the same package can call it.
+  
  When running Main, the program prints:
-Car engine started.
-Brand: Toyota, Year: 2020
-Car engine stopped.
-Driver: Aigerim, License: KZ12345
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4321b2b8-1ac6-4d0d-9dde-bbbf19f5ef0b" />
 
-Motorcycle engine started.
-Brand: Yamaha, Year: 2022
-Motorcycle engine stopped.
-Driver: Aigerim, License: KZ12345
-
-Truck engine started. Capacity: 12.5 tons
-Brand: Volvo, Year: 2018
-Truck engine stopped. Axles: 3
-Driver: Daniyar, License: KZ67890
+How to Compile and Run: 
+cd src
+javac *.java
+java Main
 
 Reflection
 
