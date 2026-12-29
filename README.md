@@ -20,7 +20,8 @@ In this program, there is a base `Vehicle` class and three specific types of veh
 - Default (no modifier) is used for `showDriver()` in `Vehicle` so classes in the same package can call it.
   
  When running Main, the program prints:
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4321b2b8-1ac6-4d0d-9dde-bbbf19f5ef0b" />
+<img width="1362" height="683" alt="image" src="https://github.com/user-attachments/assets/9f354ea6-1e69-4fb9-94b5-011c8447c058" />
+
 
 How to Compile and Run: 
 cd src
